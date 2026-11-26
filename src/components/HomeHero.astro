@@ -18,6 +18,27 @@ import { searchHomesHref, site } from '@/data/site';
     decoding="async"
     class="absolute inset-0 -z-20 h-full w-full object-cover"
   />
+  <video
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="metadata"
+    poster="/video/hero-poster.webp"
+    aria-hidden="true"
+    tabindex="-1"
+    class="hero-video pointer-events-none absolute inset-0 -z-20 h-full w-full object-cover"
+  >
+    <source src="/video/hero-720.mp4" media="(max-width: 767px)" />
+    <source src="/video/hero-1080.mp4" />
+  </video>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .hero-video {
+        display: none;
+      }
+    }
+  </style>
   <div
     class="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/35 to-black/20"
     aria-hidden="true"
