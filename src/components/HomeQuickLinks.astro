@@ -29,14 +29,14 @@ const links = [
 ];
 ---
 
-<section class="border-b border-border bg-background pb-10 pt-10">
+<section class="border-b border-border bg-background py-12 sm:py-16">
   <div class="container mx-auto px-6">
-    <div class="mx-auto grid max-w-5xl gap-3 sm:grid-cols-2 lg:grid-cols-4">
+    <div class="mx-auto grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {
         links.map(({ title, body, href, Icon }) => (
           <a
             href={href}
-            class="group rounded-xl border border-border bg-card p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/25 hover:shadow-md"
+            class="group rounded-2xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-lg"
           >
             <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 text-primary">
               <Icon size={17} aria-hidden="true" />
