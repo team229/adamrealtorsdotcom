@@ -81,6 +81,8 @@ Buying a house is exciting, but it can also bring plenty of questions. How much 
 
 As your buyer's agent, I'll help you work through these questions and understand the decisions involved in purchasing a home.
 
+<div class="steps-headings">
+
 ### Find a Home That Fits Your Needs
 
 We'll begin by discussing your budget, preferred neighborhoods, property requirements, and long-term goals. From there, we can identify suitable homes for sale and arrange property viewings.
@@ -103,11 +105,15 @@ Whether you're a first-time homebuyer or have purchased property before, my goal
 
 <a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Find Your Next Home <span aria-hidden="true">→</span></a>
 
+</div>
+
 ## Sell Your Home in Orange County
 
 Selling a home requires more than putting a property on the market. Pricing, presentation, marketing, buyer interest, and negotiation can all influence the outcome.
 
 If you're considering selling your house in Orange County, I'll help you develop a selling strategy based on your property, timeline, and current market conditions.
+
+<div class="steps-headings">
 
 ### Get a Home Value Estimate
 
@@ -144,6 +150,8 @@ Once you accept an offer, the transaction continues through the agreed-upon cont
 I'll help you stay informed throughout the process, coordinate with the relevant professionals, and understand the steps leading to the transfer of ownership and your sale proceeds.
 
 <a class="cta-inline" href="/sellers/">Let's Discuss Selling Your Home <span aria-hidden="true">→</span></a>
+
+</div>
 
 ## Explore Orange County Neighborhoods
 
@@ -229,6 +237,10 @@ My service area extends beyond these cities. If you're exploring another part of
 
 <a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Explore Your Preferred Neighborhood <span aria-hidden="true">→</span></a>
 
+<div class="split-block split-block--media-left">
+<div class="split-media"><img src="/images/hero-socal.webp" alt="Southern California residential neighborhood" loading="lazy" width="1920" height="1080"></div>
+<div class="split-text">
+
 ## Rent or Invest in Southern California Real Estate
 
 Buying a home isn't the right move for everyone at every stage of life. Some people need a rental while relocating, while others are considering purchasing a property as a long-term investment.
@@ -246,6 +258,13 @@ Real estate investment requires careful evaluation. Purchase price, financing, m
 I can help you explore available properties and understand the real estate side of the decision. Investment returns aren't guaranteed, so it's important to evaluate each property based on its individual circumstances.
 
 <a class="cta-inline" href="/contact/">Discuss Your Real Estate Goals <span aria-hidden="true">→</span></a>
+
+</div>
+</div>
+
+<div class="split-block split-block--media-right">
+<div class="split-media"><img src="/images/adam-portrait.png" alt="Adam Shaaban, Southern California Realtor" loading="lazy" width="600" height="900"></div>
+<div class="split-text">
 
 ## My Approach: Clear Guidance From Start to Finish
 
@@ -273,9 +292,14 @@ From the first conversation to closing, I'll explain the next steps, help you ke
 
 Whether you're searching for a home or preparing to list one, I'll help you understand your options and make decisions based on your priorities.
 
+</div>
+</div>
+
 ## The Home Selling Journey: From Consultation to Closing
 
 Selling a property involves several stages. While every transaction is different, the process generally includes these steps.
+
+<div class="steps-list">
 
 Consultation: Discuss your goals, timeline, and selling strategy.
 
@@ -298,6 +322,8 @@ Inspections and appraisal: Address applicable inspections, appraisal requirement
 Final preparations: Coordinate the final walkthrough and remaining contractual requirements.
 
 Closing: Complete the closing process and transfer ownership, with proceeds distributed according to the transaction.
+
+</div>
 
 The exact sequence and responsibilities can vary based on the contract, financing, property, and transaction circumstances. I'll help you understand what applies to your sale.
 

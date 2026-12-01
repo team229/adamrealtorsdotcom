@@ -8,10 +8,10 @@ type Status = 'idle' | 'sending' | 'sent' | 'error';
 const ENDPOINT = import.meta.env.PUBLIC_CONTACT_ENDPOINT as string | undefined;
 
 const fieldBase =
-  'w-full rounded-xl border border-input bg-background px-3.5 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/70 transition-colors focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20';
+  'w-full border border-white/25 bg-white px-3.5 py-2.5 text-sm text-[#111] placeholder:text-[#7a7268] transition-colors focus:border-[hsl(var(--accent))] focus:outline-none focus:ring-2 focus:ring-[hsl(var(--accent)/0.55)]';
 
 const labelBase =
-  'mb-1.5 block text-xs font-semibold uppercase tracking-wider text-muted-foreground';
+  'mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.16em] text-white/70';
 
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>('idle');
@@ -121,7 +121,7 @@ export default function ContactForm() {
             <h3 className="text-xl font-bold text-foreground" style={{ fontFamily: 'var(--font-heading)' }}>
               Message Sent!
             </h3>
-            <p className="max-w-sm text-sm text-muted-foreground leading-relaxed">
+            <p className="max-w-sm text-sm text-white/70 leading-relaxed">
               Thanks for reaching out. Adam will personally respond within 2 hours
               during business hours.
             </p>
@@ -328,13 +328,13 @@ export default function ContactForm() {
               />
             </div>
 
-            <label className="flex cursor-pointer items-start gap-2.5 text-xs leading-relaxed text-muted-foreground">
+            <label className="flex cursor-pointer items-start gap-2.5 text-xs leading-relaxed text-white/70">
               <input
                 type="checkbox"
                 name="terms_and_conditions"
                 checked={values.consent}
                 onChange={update('consent')}
-                className="mt-0.5 h-4 w-4 shrink-0 rounded border-input accent-primary"
+                className="mt-0.5 h-4 w-4 shrink-0 border-white/40 accent-[hsl(var(--accent))]"
               />
               <span>
                 By checking this box, I consent to receive non-marketing text messages
@@ -352,7 +352,7 @@ export default function ContactForm() {
             <button
               type="submit"
               disabled={status === 'sending'}
-              className="mt-1 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition-colors hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-60"
+              className="mt-1 inline-flex w-full items-center justify-center gap-2 bg-[hsl(var(--accent))] px-6 py-3 text-sm font-semibold text-white transition-colors hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-60"
             >
               {status === 'sending' ? (
                 <>
@@ -367,7 +367,7 @@ export default function ContactForm() {
               )}
             </button>
 
-            <p className="text-center text-xs text-muted-foreground">
+            <p className="text-center text-xs text-white/70">
               No spam, ever. Your info stays private.
             </p>
           </motion.form>

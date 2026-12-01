@@ -44,28 +44,35 @@ const cities = cityPages.filter((city) => city.name !== current);
         </a>
       </div>
 
-      <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {
           cities.map((city) => (
             <a
               href={city.route}
               data-reveal
-              class="group flex items-center justify-between gap-3 rounded-xl border border-border bg-card px-5 py-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/25 hover:shadow-md"
+              class="group flex min-h-[9rem] flex-col justify-between border border-[#E3E0DA] bg-card p-6 transition-colors duration-200 hover:border-[#111]"
             >
-              <span>
+              <span class="flex items-start justify-between gap-3">
+                <span class="text-[11px] uppercase tracking-[0.18em] text-[#6b6459]">
+                  Southern California
+                </span>
+                <ArrowUpRight
+                  size={16}
+                  className="shrink-0 text-muted-foreground transition-colors duration-200 group-hover:text-[#111]"
+                  aria-hidden="true"
+                />
+              </span>
+              <span class="mt-4 block">
                 <span
-                  class="block text-base font-bold text-foreground"
+                  class="block text-2xl leading-tight text-foreground"
                   style="font-family: var(--font-heading)"
                 >
                   {city.name}
                 </span>
-                <span class="text-xs text-muted-foreground">Houses for sale & market guide</span>
+                <span class="mt-1 block text-xs text-muted-foreground">
+                  Houses for sale &amp; market guide
+                </span>
               </span>
-              <ArrowUpRight
-                size={16}
-                className="shrink-0 text-muted-foreground transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary"
-                aria-hidden="true"
-              />
             </a>
           ))
         }

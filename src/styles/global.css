@@ -309,3 +309,107 @@
     display: none;
   }
 }
+
+@layer components {
+  /* Numbered editorial steps (CSS counters, no content rewrite). */
+  .home-prose .steps-headings,
+  .home-prose .steps-list {
+    counter-reset: step;
+  }
+
+  .home-prose .steps-headings > h3 {
+    position: relative;
+    counter-increment: step;
+    padding-left: 4rem;
+    margin-top: 2.5rem;
+  }
+
+  .home-prose .steps-headings > h3::before {
+    content: counter(step, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 0.05em;
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    line-height: 1;
+    color: hsl(var(--accent));
+  }
+
+  .home-prose .steps-list > p {
+    position: relative;
+    counter-increment: step;
+    margin: 0;
+    padding: 1.5rem 0 1.5rem 4rem;
+    border-top: 1px solid var(--hairline);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: hsl(var(--foreground) / 0.85);
+  }
+
+  .home-prose .steps-list > p:first-child {
+    border-top: 0;
+    padding-top: 0.25rem;
+  }
+
+  .home-prose .steps-list > p::before {
+    content: counter(step, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 1.5rem;
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    line-height: 1;
+    color: hsl(var(--accent));
+  }
+
+  .home-prose .steps-list > p:first-child::before {
+    top: 0.25rem;
+  }
+
+  /* Alternating image/text split blocks. */
+  .home-prose .split-block {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    margin: 3rem 0;
+  }
+
+  .home-prose .split-block .split-media img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 1px solid var(--hairline);
+    filter: grayscale(0.15) contrast(1.02);
+  }
+
+  .home-prose .split-block--media-right .split-media {
+    order: 2;
+  }
+
+  .home-prose .split-block .split-text > h2 {
+    position: static;
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+    font-family: var(--font-heading);
+    font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+    font-weight: 500;
+    line-height: 1.08;
+  }
+
+  .home-prose .split-block .split-text > h2::before {
+    display: none;
+  }
+
+  @media (max-width: 900px) {
+    .home-prose .split-block {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    .home-prose .split-block--media-right .split-media {
+      order: 0;
+    }
+  }
+}
