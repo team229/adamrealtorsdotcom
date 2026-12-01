@@ -30,6 +30,8 @@ faqs:
     a: "Adam serves clients throughout Southern California, with a focus on helping people buy, sell, rent, and explore residential real estate opportunities. Contact him to discuss your preferred location and confirm whether he can assist with your specific transaction."
 ---
 
+<div class="intro-split">
+
 ## Your Southern California Real Estate Agent
 
 Buying or selling a home is a major decision, and having the right real estate agent can make the process easier to navigate. I'm Adam, a real estate agent with Century 21, helping clients buy, sell, rent, and invest in residential properties throughout Orange County and Southern California.
@@ -44,6 +46,10 @@ Ready to get started? Contact me to discuss your real estate goals and create a 
 
 <a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Search Homes for Sale <span aria-hidden="true">→</span></a>
 <a class="cta-inline" href="https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua" target="_blank" rel="noopener noreferrer">Get a Home Value Estimate <span aria-hidden="true">→</span></a>
+
+</div>
+
+<div class="search-band">
 
 ## Search Homes for Sale in Orange County, CA
 
@@ -66,6 +72,8 @@ Finding the right property involves more than browsing photos. Location, commute
 If you're not sure where to begin, let's discuss your budget and what you want in a home. I can help you organize your search and understand the next steps.
 
 <a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Explore Orange County Property Listings <span aria-hidden="true">→</span></a>
+
+</div>
 
 ## Buying a Home in Southern California
 

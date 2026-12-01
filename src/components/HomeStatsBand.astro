@@ -1,0 +1,32 @@
+---
+// Editorial stats band. Only values already stated in Adam's own copy:
+// "over 10 years of sales experience", "in Southern California since 2007",
+// and the nine cities listed in cityPages. No fabricated numbers.
+import { cityPages } from '@/data/site';
+
+const stats = [
+  { value: '10+', label: 'Years in sales' },
+  { value: '2007', label: 'In Southern California since' },
+  { value: String(cityPages.length), label: 'Neighborhoods covered' },
+];
+---
+
+<section aria-label="At a glance" class="border-y border-[#E3E0DA] bg-[#FAF9F6]">
+  <div class="mx-auto max-w-[1200px] px-6 py-14 sm:py-16">
+    <div class="grid grid-cols-1 divide-y divide-[#E3E0DA] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+      {
+        stats.map((stat) => (
+          <div class="px-2 py-8 text-center sm:py-2">
+            <p
+              class="text-[clamp(3rem,6vw,4.5rem)] leading-none text-[#111]"
+              style="font-family: var(--font-heading)"
+            >
+              {stat.value}
+            </p>
+            <p class="mt-3 text-[11px] uppercase tracking-[0.18em] text-[#6b6459]">{stat.label}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

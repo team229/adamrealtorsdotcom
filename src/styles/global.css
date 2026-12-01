@@ -4,44 +4,48 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 4%;
+    /* Editorial palette: near-black ink, off-white paper, one warm earth accent. */
+    --background: 40 24% 97%;          /* #FAF9F6 off-white */
+    --foreground: 0 0% 7%;             /* #111 ink */
     --card: 0 0% 100%;
-    --card-foreground: 240 28% 14%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 4%;
-    --primary: 210 20% 18%;
+    --card-foreground: 0 0% 7%;
+    --popover: 0 0% 97%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 0 0% 7%;                /* near-black replaces blue */
     --primary-foreground: 0 0% 100%;
-    --secondary: 36 25% 96%;
-    --secondary-foreground: 210 10% 32%;
-    --muted: 36 20% 97%;
-    --muted-foreground: 210 8% 42%;
-    --accent: 42 55% 52%;
+    --secondary: 40 18% 95%;
+    --secondary-foreground: 0 0% 20%;
+    --muted: 40 16% 95%;
+    --muted-foreground: 0 0% 33%;
+    --accent: 32 42% 45%;              /* warm earth */
     --accent-foreground: 0 0% 100%;
-    --accent-strong: 36 45% 36%;
-    --destructive: 0 84% 60%;
+    --accent-strong: 32 42% 34%;
+    --destructive: 0 65% 45%;
     --destructive-foreground: 0 0% 100%;
-    --border: 36 18% 88%;
-    --input: 36 18% 88%;
-    --ring: 210 20% 18%;
+    --border: 40 15% 88%;              /* #E3E0DA hairline */
+    --input: 40 15% 85%;
+    --ring: 0 0% 7%;
 
     --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-heading: 'Cormorant Garamond', Georgia, serif;
     --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
 
-    --section-py: 5rem;
-    --section-py-sm: 3.5rem;
+    /* Editorial rhythm */
+    --hairline: #e3e0da;
+    --section-py: 6rem;               /* 96px desktop */
+    --section-py-sm: 3.5rem;          /* 56px mobile */
     --section-gap: 2.5rem;
-    --card-radius: 0.75rem;
-    --eyebrow-tracking: 0.2em;
+    --card-radius: 0rem;              /* square corners */
+    --eyebrow-tracking: 0.18em;
     --font-mono: ui-monospace, 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas,
       'Courier New', monospace;
 
-    --adam-shadow-sm: 0 8px 32px hsl(var(--primary) / 0.13);
-    --adam-shadow-md: 0 16px 48px hsl(var(--primary) / 0.18);
-    --adam-shadow-hover: 0 8px 32px hsl(var(--primary) / 0.35);
+    /* Retire drop shadows and blue gradients site-wide. */
+    --adam-shadow-sm: none;
+    --adam-shadow-md: none;
+    --adam-shadow-hover: none;
 
-    --radius: 0.5rem;
+    --radius: 0rem;
   }
 
   * {
@@ -202,5 +206,106 @@
 
   .page-prose .cta-inline + .cta-inline {
     @apply ml-0 sm:ml-3;
+  }
+}
+
+@layer components {
+  /* ------------------------------------------------------------------
+     Homepage editorial treatment (kind === 'home' only).
+     Serif-led, rules between sections, generous rhythm, no cards/shadows.
+     ------------------------------------------------------------------ */
+  .home-prose {
+    max-width: 46rem;
+  }
+
+  .home-prose > h2 {
+    position: relative;
+    margin-top: 0;
+    padding-top: 2rem;
+    border-top: 1px solid var(--hairline);
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4.2vw, 3rem);
+    font-weight: 500;
+    line-height: 1.06;
+    letter-spacing: -0.01em;
+    color: hsl(var(--foreground));
+  }
+
+  .home-prose > h2::before {
+    content: "";
+    display: block;
+    width: 2.5rem;
+    height: 2px;
+    margin-bottom: 1.5rem;
+    background: hsl(var(--accent));
+  }
+
+  .home-prose > h2 + p,
+  .home-prose > h2 + div {
+    margin-top: 1.5rem;
+  }
+
+  .home-prose > h3 {
+    margin-top: 2.75rem;
+    font-family: var(--font-heading);
+    font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+    font-weight: 500;
+    line-height: 1.15;
+    color: hsl(var(--foreground));
+  }
+
+  .home-prose > p {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    color: hsl(var(--foreground) / 0.82);
+  }
+
+  /* Two-column intro with a full-width serif lead. */
+  .home-prose .intro-split {
+    column-count: 2;
+    column-gap: 3rem;
+  }
+
+  .home-prose .intro-split > h2,
+  .home-prose .intro-split > p:first-of-type,
+  .home-prose .intro-split > p:has(.cta-inline) {
+    column-span: all;
+  }
+
+  .home-prose .intro-split > p:first-of-type {
+    font-family: var(--font-heading);
+    font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+    line-height: 1.4;
+    color: hsl(var(--foreground));
+  }
+
+  @media (max-width: 640px) {
+    .home-prose .intro-split {
+      column-count: 1;
+    }
+  }
+
+  /* Full-bleed off-white band for the Search Homes section. */
+  .home-prose .search-band {
+    margin-inline: calc(50% - 50vw);
+    background: hsl(var(--background));
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+    padding: 4rem 1.5rem;
+  }
+
+  .home-prose .search-band > * {
+    max-width: 44rem;
+    margin-inline: auto;
+  }
+
+  .home-prose .search-band > h2 {
+    position: static;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .home-prose .search-band > h2::before {
+    display: none;
   }
 }
