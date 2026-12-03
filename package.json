@@ -7,7 +7,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "astro": "astro"
+    "astro": "astro",
+    "listings": "node scripts/fetch-listings.mjs"
   },
   "type": "module",
   "dependencies": {
@@ -28,5 +29,5 @@
     "typescript": "^6.0.3"
   },
   "private": true,
-  "description": "Realtime contact experience for Adam the Realtor — Astro + React replica of adamtherealtor.com/contact"
+  "description": "Realtime contact experience for Adam the Realtor \u2014 Astro + React replica of adamtherealtor.com/contact"
 }

@@ -1,0 +1,55 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { absolute, agentSchema, breadcrumbSchema, webPageSchema } from '@/lib/seo';
+
+const title = 'Neighborhood News | Adam the Realtor';
+const description =
+  'Local Orange County neighborhood news and market updates for buyers and sellers, curated for Adam Shaaban at Century 21 Affiliated.';
+const canonical = absolute('/neighborhood-news/');
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Neighborhood News', href: '/neighborhood-news/' },
+];
+const newsUrl =
+  'https://engage.century21.com/neighborhood_news/page?agent_uuid=a22c6308-ef0b-4be8-8764-be65c7effe93&status=active&days=30&from_email=false&ptype=1%2C2%2C3%2C4%2C5%2C7%2C9';
+const schemas = [
+  agentSchema(),
+  webPageSchema({ url: canonical, name: title, description, type: 'WebPage' }),
+  breadcrumbSchema(crumbs),
+];
+---
+
+<BaseLayout title={title} description={description} canonical={canonical} schema={schemas}>
+  <PageHero
+    eyebrow="Neighborhood news"
+    h1="Neighborhood News for Orange County"
+    lede="Recent local updates and market activity for the neighborhoods Adam serves."
+    crumbs={crumbs}
+    ctas={[]}
+  />
+
+  <section class="bg-background py-12 sm:py-16">
+    <div class="container mx-auto px-6">
+      <div class="mx-auto max-w-5xl">
+        <div class="overflow-hidden border border-border bg-card">
+          <iframe
+            src={newsUrl}
+            title="Century 21 neighborhood news"
+            class="h-[760px] w-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <p class="mt-4 text-xs text-muted-foreground">
+          Neighborhood news is provided through Century 21's engagement platform. If it does not
+          load, <a href="/contact/" class="text-primary underline">contact Adam</a> for the latest
+          local updates.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand heading="Curious what this means for your home?" body="Ask Adam how recent neighborhood activity affects your buying or selling plans." />
+</BaseLayout>

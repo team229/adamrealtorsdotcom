@@ -39,7 +39,7 @@ Whether you're buying your first home, moving to a different neighborhood, looki
 
 Explore Garden Grove houses for sale, compare available properties, and let's discuss what you're looking for in your next home.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Explore Garden Grove Homes for Sale <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Explore Garden Grove Homes for Sale <span aria-hidden="true">→</span></a>
 <a class="cta-inline" href="/contact/">Contact Adam the Realtor <span aria-hidden="true">→</span></a>
 
 ## Explore Homes for Sale in Garden Grove, California
@@ -76,7 +76,7 @@ If you're considering buying a property as an investment, evaluate more than the
 
 I'll help you explore available properties and identify factors to consider as you assess your options. Rental demand, appreciation, and investment returns are never guaranteed, so use realistic assumptions when evaluating a potential purchase.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Browse Garden Grove Real Estate Listings <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Browse Garden Grove Real Estate Listings <span aria-hidden="true">→</span></a>
 
 ## Why Consider Buying a Home in Garden Grove, CA?
 
@@ -211,7 +211,7 @@ After an offer is accepted, the transaction may involve inspections, appraisal, 
 
 I'll help coordinate the process and keep you informed as you work toward closing. Your final proceeds will depend on the agreed sale price, mortgage payoff, closing expenses, and other applicable costs.
 
-<a class="cta-inline" href="https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua" target="_blank" rel="noopener noreferrer">Request a Garden Grove Home Value Estimate <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/home-valuation/" target="_blank" rel="noopener noreferrer">Request a Garden Grove Home Value Estimate <span aria-hidden="true">→</span></a>
 
 ## The Home Buying Process in Garden Grove
 

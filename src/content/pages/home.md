@@ -44,8 +44,8 @@ My goal is simple: to understand what matters to you, communicate clearly, and g
 
 Ready to get started? Contact me to discuss your real estate goals and create a plan that fits your needs.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Search Homes for Sale <span aria-hidden="true">→</span></a>
-<a class="cta-inline" href="https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua" target="_blank" rel="noopener noreferrer">Get a Home Value Estimate <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Search Homes for Sale <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/home-valuation/" target="_blank" rel="noopener noreferrer">Get a Home Value Estimate <span aria-hidden="true">→</span></a>
 
 </div>
 
@@ -71,7 +71,7 @@ Finding the right property involves more than browsing photos. Location, commute
 
 If you're not sure where to begin, let's discuss your budget and what you want in a home. I can help you organize your search and understand the next steps.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Explore Orange County Property Listings <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Explore Orange County Property Listings <span aria-hidden="true">→</span></a>
 
 </div>
 
@@ -103,7 +103,7 @@ I'll help you keep track of key milestones, coordinate communication with the pa
 
 Whether you're a first-time homebuyer or have purchased property before, my goal is to make the process organized, transparent, and aligned with your goals.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Find Your Next Home <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Find Your Next Home <span aria-hidden="true">→</span></a>
 
 </div>
 
@@ -121,7 +121,7 @@ The first step is understanding what your property may be worth in today's marke
 
 An online estimate can provide an initial reference, but a more informed pricing strategy should account for local comparable properties and current competition.
 
-<a class="cta-inline" href="https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua" target="_blank" rel="noopener noreferrer">Request a Home Value Estimate <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/home-valuation/" target="_blank" rel="noopener noreferrer">Request a Home Value Estimate <span aria-hidden="true">→</span></a>
 
 ### Prepare Your Property for Buyers
 
@@ -235,7 +235,7 @@ Whether you're buying a home or preparing to sell, understanding local comparabl
 
 My service area extends beyond these cities. If you're exploring another part of Orange County or a nearby Southern California community, contact me to discuss your preferred location and real estate needs.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Explore Your Preferred Neighborhood <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Explore Your Preferred Neighborhood <span aria-hidden="true">→</span></a>
 
 <div class="split-block split-block--media-left">
 <div class="split-media"><img src="/images/hero-socal.webp" alt="Southern California residential neighborhood" loading="lazy" width="1920" height="1080"></div>

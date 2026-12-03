@@ -44,8 +44,8 @@ Looking to buy or sell a home in Orange County or elsewhere in Southern Californ
 
 Call or text Adam to discuss your plans and take the next step.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Search Homes for Sale <span aria-hidden="true">→</span></a>
-<a class="cta-inline" href="https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua" target="_blank" rel="noopener noreferrer">Get a Home Value Estimate <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Search Homes for Sale <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/home-valuation/" target="_blank" rel="noopener noreferrer">Get a Home Value Estimate <span aria-hidden="true">→</span></a>
 <a class="cta-inline" href="/contact/">Contact Adam <span aria-hidden="true">→</span></a>
 
 ## Your Real Estate Goals Come First

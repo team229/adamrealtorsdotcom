@@ -1,0 +1,85 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import ListingsExplorer from '@/components/ListingsExplorer.tsx';
+import {
+  attribution,
+  bedsBathsSqft,
+  cityOf,
+  equalHousing,
+  fetchedAt,
+  fullAddress,
+  listings,
+  primaryImage,
+  slugOf,
+  numberFound,
+} from '@/lib/listings';
+import { absolute, agentSchema, breadcrumbSchema, webPageSchema } from '@/lib/seo';
+
+const title = 'Homes for Sale in Orange County | Adam the Realtor';
+const description =
+  'Browse active homes for sale across Orange County with Adam Shaaban at Century 21 Affiliated. Photos, prices, beds, baths and full listing details.';
+const canonical = absolute('/listings/');
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Listings', href: '/listings/' },
+];
+
+const items = listings.map((l, i) => ({
+  slug: slugOf(l, i),
+  price: l.display_price ?? '',
+  beds: l.bedrooms ?? null,
+  baths: l.bathrooms ?? null,
+  sqft: l.display_sqft ?? '',
+  address: l.location?.address ?? l.display_address ?? l.title ?? '',
+  city: cityOf(l),
+  status: l.status_name_for_view ?? 'Active',
+  type: l.property_type ?? '',
+  image: primaryImage(l)?.gallery_url ?? primaryImage(l)?.full_url ?? '',
+  alt: l.title ? `${l.title} — ${fullAddress(l)}` : `Listing at ${fullAddress(l)}`,
+  credit: l.credit ?? '',
+}));
+
+const updated = new Date(fetchedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const sourceMls = listings[0]?.mls ?? 'CRMLS';
+
+const schemas = [
+  agentSchema(),
+  webPageSchema({ url: canonical, name: title, description, type: 'CollectionPage' }),
+  breadcrumbSchema(crumbs),
+];
+---
+
+<BaseLayout title={title} description={description} canonical={canonical} schema={schemas}>
+  <PageHero
+    eyebrow="Homes for sale"
+    h1="Search Homes for Sale in Orange County"
+    lede="Active listings from CRMLS, updated automatically. Filter by city, property type and bedrooms, then open any home for full details."
+    crumbs={crumbs}
+    ctas={[]}
+  />
+
+  <section class="bg-background py-12 sm:py-16">
+    <div class="container mx-auto px-6">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-8 flex flex-wrap items-baseline justify-between gap-3 border-b border-border pb-4">
+          <p class="text-sm font-semibold text-foreground">
+            {numberFound} active listings · updated {updated}
+          </p>
+          <p class="text-xs text-muted-foreground">Source: {sourceMls} · Data refreshed daily</p>
+        </div>
+
+        <ListingsExplorer client:load items={items} />
+
+        <div class="mt-12 border-t border-border pt-6 text-xs leading-relaxed text-muted-foreground">
+          <p>{attribution}</p>
+          <p class="mt-2">{equalHousing} All information provided is deemed reliable but is not guaranteed and should be independently verified.</p>
+          <p class="mt-2">Based on information from CRMLS as of {updated}. {listings[0]?.credit ?? ''}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand heading="Want to see a home in person?" body="Tell Adam which listings caught your eye and he will arrange a tour and walk you through the numbers." />
+</BaseLayout>

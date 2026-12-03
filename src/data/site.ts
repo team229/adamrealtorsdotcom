@@ -98,14 +98,20 @@ export const cityPages: CityPage[] = [
   },
 ];
 
-export const neighborhoodNewsHref =
+export const neighborhoodNewsUrl =
   'https://engage.century21.com/neighborhood_news/page?agent_uuid=a22c6308-ef0b-4be8-8764-be65c7effe93&status=active&days=30&from_email=false&ptype=1%2C2%2C3%2C4%2C5%2C7%2C9';
 
-export const homeValuationHref =
+/** Internal route so the header nav never leaves the site. */
+export const neighborhoodNewsHref = '/neighborhood-news/';
+
+export const valuationWidgetUrl =
   'https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua';
 
-export const searchHomesHref =
-  'https://adamshaaban.sites.c21.homes/search/#status=active&sold_days=180&pstatus=1%2C11&ls_conversion=acres&location_search_field=300%20E%20Commonwealth%20Ave%2C%20Fullerton%2C%20CA%2092832%2C%20USA&drive_time=09%3A00&drive_duration=15&drive_avoid_ferry=1&drive_departure=1&ss_locale=en-US&ss_email_freq=40&ss_send_zero_result=1&center_lat=33.87040629619043&center_lon=-117.91992655659988&center_lat_pan=33.87040629619043&center_lon_pan=-117.91992655659988&geotype=circle&pgsize=20&startidx=0&sort_by=1&company_uuid=19637992&commute=0&buffer_miles=1&geospatial=true&agent_uuid=a22c6308-ef0b-4be8-8764-be65c7effe93&ptype=1%2C2%2C3%2C4%2C5%2C7%2C9%2C8&searchType=criteria&omit_hidden=true&ex_pend=true&currency=USD';
+/** Internal route so the header nav never leaves the site. */
+export const homeValuationHref = '/home-valuation/';
+
+/** Internal listings route (data snapshot built from MoxiWorks). */
+export const searchHomesHref = '/listings/';
 
 /** Primary navigation. Groups without items render as a single link. */
 export const nav: NavGroup[] = [
@@ -115,7 +121,7 @@ export const nav: NavGroup[] = [
     href: '/buyers/',
     items: [
       { label: 'Buying Guide', href: '/buyers/' },
-      { label: 'Search Homes for Sale', href: searchHomesHref, external: true },
+      { label: 'Search Homes for Sale', href: searchHomesHref },
       { label: 'Get Pre-Approved', href: '/mortgage/' },
       { label: 'Request a Consultation', href: '/contact/' },
     ],
@@ -125,7 +131,7 @@ export const nav: NavGroup[] = [
     href: '/sellers/',
     items: [
       { label: 'Selling Guide', href: '/sellers/' },
-      { label: 'Get a Home Value Estimate', href: homeValuationHref, external: true },
+      { label: 'Get a Home Value Estimate', href: homeValuationHref },
       { label: 'Request a Consultation', href: '/contact/' },
     ],
   },
@@ -300,7 +306,6 @@ export const contact = {
         title: 'Get My Home Value',
         body: 'Get an instant, data-driven estimate for your Southern California home.',
         href: homeValuationHref,
-        external: true,
       },
       {
         id: 't2',
@@ -323,15 +328,15 @@ export const contact = {
 export const footerLinks = {
   buy: [
     { label: 'Buyers Guide', href: '/buyers/' },
-    { label: 'Search Homes', href: searchHomesHref, external: true },
+    { label: 'Search Homes', href: searchHomesHref },
     { label: 'Get Pre-Approved', href: '/contact/' },
     { label: 'About Adam', href: '/about/' },
   ],
   sell: [
     { label: 'Sellers Guide', href: '/sellers/' },
-    { label: 'Get a Home Value Estimate', href: homeValuationHref, external: true },
+    { label: 'Get a Home Value Estimate', href: homeValuationHref },
     { label: 'Request a Consultation', href: '/contact/' },
-    { label: 'Neighborhood News', href: neighborhoodNewsHref, external: true },
+    { label: 'Neighborhood News', href: neighborhoodNewsHref },
   ],
   areas: cityPages.map((city) => ({ label: city.name, href: city.route })),
   legal: [

@@ -1,0 +1,55 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { site } from '@/data/site';
+import { absolute, agentSchema, breadcrumbSchema, webPageSchema } from '@/lib/seo';
+
+const title = 'Home Valuation | Adam the Realtor';
+const description =
+  'Request a home value estimate for your Orange County property. Powered by the CloudCMA valuation tool, with direct help from Adam Shaaban at Century 21.';
+const canonical = absolute('/home-valuation/');
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Home Valuation', href: '/home-valuation/' },
+];
+const widgetUrl =
+  'https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua';
+const schemas = [
+  agentSchema(),
+  webPageSchema({ url: canonical, name: title, description, type: 'WebPage' }),
+  breadcrumbSchema(crumbs),
+];
+---
+
+<BaseLayout title={title} description={description} canonical={canonical} schema={schemas}>
+  <PageHero
+    eyebrow="Home valuation"
+    h1="What is your home worth?"
+    lede="Get a data-driven estimate for your Southern California home, then talk it through with Adam."
+    crumbs={crumbs}
+    ctas={[]}
+  />
+
+  <section class="bg-background py-12 sm:py-16">
+    <div class="container mx-auto px-6">
+      <div class="mx-auto max-w-5xl">
+        <div class="overflow-hidden border border-border bg-card">
+          <iframe
+            src={widgetUrl}
+            title="Home value estimate form"
+            class="h-[720px] w-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <p class="mt-4 text-xs text-muted-foreground">
+          The estimate is provided by the CloudCMA widget. If it does not load, call {site.phone} or
+          <a href="/contact/" class="text-primary underline">request a valuation from Adam</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand heading="Want a more accurate number?" body="Online estimates are a starting point. Adam can review recent comparable sales and give you a property-specific pricing strategy." />
+</BaseLayout>

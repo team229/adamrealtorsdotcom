@@ -37,7 +37,7 @@ I'm Adam, a Century 21 real estate agent serving Southern California. I've calle
 
 If you're searching for an Anaheim, CA home for sale, I can help you explore available listings, compare properties, understand the buying process, and plan your next move.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Search Anaheim Homes for Sale <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Search Anaheim Homes for Sale <span aria-hidden="true">→</span></a>
 <a class="cta-inline" href="/contact/">Contact Adam <span aria-hidden="true">→</span></a>
 
 ## Explore Homes for Sale in Anaheim, CA
@@ -74,7 +74,7 @@ Use the available CRMLS property search to explore houses for sale in Anaheim, C
 
 As you compare homes, look beyond the asking price. Property condition, location, potential maintenance, financing requirements, and the terms of a purchase can all affect your decision.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Browse Anaheim Homes for Sale <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Browse Anaheim Homes for Sale <span aria-hidden="true">→</span></a>
 
 ## Why Buy a Home in Anaheim?
 
@@ -172,7 +172,7 @@ Inspections and other investigations can help you understand the property's cond
 
 The transaction proceeds according to the signed agreement, applicable contingencies, financing requirements, and closing deadlines. I'll help you stay informed and coordinate with the relevant parties as you work toward completing the purchase.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Start Your Anaheim Home Search <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Start Your Anaheim Home Search <span aria-hidden="true">→</span></a>
 
 ## Selling a House in Anaheim, CA
 
@@ -202,7 +202,7 @@ Help coordinate inspections, respond to applicable requests, monitor contractual
 
 Every property is different, so the selling strategy should be based on the home's specific characteristics and your priorities.
 
-<a class="cta-inline" href="https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua" target="_blank" rel="noopener noreferrer">Request a Home Value Estimate <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/home-valuation/" target="_blank" rel="noopener noreferrer">Request a Home Value Estimate <span aria-hidden="true">→</span></a>
 <a class="cta-inline" href="/sellers/">Discuss Selling Your Anaheim Home <span aria-hidden="true">→</span></a>
 
 ## Why Work With Adam the Realtor?
@@ -253,5 +253,5 @@ Real estate conditions change over time. Rather than relying on outdated citywid
 
 I can help you review the available information and discuss a practical strategy for buying or selling in Anaheim.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Explore Current Anaheim Listings <span aria-hidden="true">→</span></a>
-<a class="cta-inline" href="https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua" target="_blank" rel="noopener noreferrer">Request a Home Value Estimate <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Explore Current Anaheim Listings <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/home-valuation/" target="_blank" rel="noopener noreferrer">Request a Home Value Estimate <span aria-hidden="true">→</span></a>

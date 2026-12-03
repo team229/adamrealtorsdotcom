@@ -184,16 +184,12 @@ export default function Header({ pathname }: HeaderProps) {
 
             <a
               href={neighborhoodNewsHref}
-              target="_blank"
-              rel="noopener noreferrer"
               className="rounded-lg px-2.5 py-2 text-sm font-semibold text-foreground transition-colors hover:bg-secondary hover:text-primary"
             >
               Neighborhood News
             </a>
             <a
               href={homeValuationHref}
-              target="_blank"
-              rel="noopener noreferrer"
               className="rounded-lg px-3 py-2 text-sm font-semibold bg-accent text-white transition-colors hover:bg-accent/90"
             >
               Home Valuation
@@ -314,8 +310,6 @@ export default function Header({ pathname }: HeaderProps) {
 
                 <a
                   href={neighborhoodNewsHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   onClick={() => setMobileOpen(false)}
                   className="block py-4 text-base font-semibold text-foreground hover:text-primary"
                 >
@@ -323,8 +317,6 @@ export default function Header({ pathname }: HeaderProps) {
                 </a>
                 <a
                   href={homeValuationHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   onClick={() => setMobileOpen(false)}
                   className="block py-4 text-base font-semibold text-accent hover:text-accent/80"
                 >

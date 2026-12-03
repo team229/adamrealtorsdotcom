@@ -39,7 +39,7 @@ Whether you're buying your first home, moving to a different neighborhood, looki
 
 Explore Orange houses for sale, compare available properties, and let's discuss what you're looking for in your next home.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Explore Orange Homes for Sale <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Explore Orange Homes for Sale <span aria-hidden="true">→</span></a>
 <a class="cta-inline" href="/contact/">Contact Adam the Realtor <span aria-hidden="true">→</span></a>
 
 ## Explore Homes for Sale in Orange, California
@@ -86,7 +86,7 @@ Orange may also be worth exploring if you're considering a residential real esta
 
 Before purchasing, evaluate potential rental income, comparable rental properties, insurance, property taxes, financing, repairs, and any applicable HOA or local restrictions. Rental demand, appreciation, and returns are not guaranteed, so use realistic assumptions when assessing an opportunity.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Browse Orange Real Estate Listings <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Browse Orange Real Estate Listings <span aria-hidden="true">→</span></a>
 
 ## Why Consider Buying a Home in Orange, CA?
 
@@ -225,7 +225,7 @@ After an offer is accepted, the transaction may involve inspections, appraisal, 
 
 I'll help coordinate the process and keep you informed as you work toward closing. Your final proceeds will depend on the agreed sale price, mortgage payoff, closing expenses, and other applicable costs.
 
-<a class="cta-inline" href="https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua" target="_blank" rel="noopener noreferrer">Request an Orange Home Value Estimate <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/home-valuation/" target="_blank" rel="noopener noreferrer">Request an Orange Home Value Estimate <span aria-hidden="true">→</span></a>
 
 ## The Home Buying Process in Orange, California
 

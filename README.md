@@ -209,3 +209,23 @@ a city means adding one Markdown file plus one entry in `cityPages`.
 - Trailing-slash URLs everywhere (`trailingSlash: 'always'`), matching the
   directory output served by Bunny CDN.
 - `404.html` is `noindex, follow` and links to every main section.
+
+
+## Listings (IDX) and internal routes
+
+- `npm run listings` fetches active listings from the MoxiWorks search API and writes
+  `src/data/listings.json`. Refresh with `npm run listings` (committed snapshot), then `npm run build`.
+  The build reads only the committed snapshot; it never calls the API at request time.
+- `/listings/` is the internal destination for every "Search Homes" link. Each listing
+  gets a static detail page at `/listings/<id>/`.
+- `/home-valuation/` embeds the existing CloudCMA widget; `/neighborhood-news/` embeds
+  the existing Century 21 engagement page. The header nav points at these internal
+  routes so no nav link leaves adamtherealtor.com.
+- Per-listing CRMLS credit is shown on every card and detail page; the listings footer
+  carries the IDX disclaimer and Equal Housing note.
+
+### Compliance / approval
+
+Public/IDX display of this listing data requires the agent's broker and CRMLS approval
+before launch. This repository does not claim that approval exists. Refresh the snapshot
+at least daily before the data is shown publicly; a stale snapshot shows stale listings.

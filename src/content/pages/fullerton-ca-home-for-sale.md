@@ -41,7 +41,7 @@ Explore Fullerton houses for sale, compare available properties, and let's discu
 
 Looking to buy in Fullerton? Let's narrow down your options based on your budget, preferred location, and property requirements.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Explore Fullerton Homes for Sale <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Explore Fullerton Homes for Sale <span aria-hidden="true">→</span></a>
 <a class="cta-inline" href="/contact/">Contact Adam the Realtor <span aria-hidden="true">→</span></a>
 
 ## Explore Homes for Sale in Fullerton, California
@@ -78,7 +78,7 @@ Fullerton may also be worth exploring if you're considering a residential real e
 
 Before purchasing, evaluate comparable rental properties, property taxes, insurance, potential repairs, HOA restrictions, and other ongoing expenses. Rental income and appreciation are not guaranteed, so it's important to assess each opportunity using realistic assumptions.
 
-<a class="cta-inline" href="https://adamshaaban.sites.c21.homes/search/" target="_blank" rel="noopener noreferrer">Discuss Your Fullerton Property Search <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Discuss Your Fullerton Property Search <span aria-hidden="true">→</span></a>
 
 ## Why Consider Buying a Home in Fullerton, CA?
 
@@ -202,7 +202,7 @@ After accepting an offer, the transaction may involve inspections, appraisal, ti
 
 I'll help coordinate the process and keep you informed as you move toward closing and receiving your proceeds, subject to the transaction's terms and completion.
 
-<a class="cta-inline" href="https://app.cloudcma.com/api_widget/806ed06610f9789526ca7ec97a55a11d/show?post_url=https://app.cloudcma.com&source_url=ua" target="_blank" rel="noopener noreferrer">Request a Fullerton Home Value Estimate <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/home-valuation/" target="_blank" rel="noopener noreferrer">Request a Fullerton Home Value Estimate <span aria-hidden="true">→</span></a>
 
 ## The Home Buying Process in Fullerton
 
