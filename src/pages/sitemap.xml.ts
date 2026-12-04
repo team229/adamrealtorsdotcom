@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { absolute } from '@/lib/seo';
+import { listings, slugOf, fetchedAt } from '@/lib/listings';
 
 /** Used for pages that carry no `updated` value in frontmatter. */
 const FALLBACK_DATE = '2026-10-26';
@@ -41,6 +42,30 @@ export const GET: APIRoute = async () => {
       changefreq: 'weekly',
       priority: '0.7',
     },
+    {
+      loc: absolute('/listings/'),
+      lastmod: fetchedAt.slice(0, 10),
+      changefreq: 'daily',
+      priority: '0.9',
+    },
+    {
+      loc: absolute('/home-valuation/'),
+      lastmod: FALLBACK_DATE,
+      changefreq: 'monthly',
+      priority: '0.7',
+    },
+    {
+      loc: absolute('/neighborhood-news/'),
+      lastmod: FALLBACK_DATE,
+      changefreq: 'weekly',
+      priority: '0.6',
+    },
+    ...listings.map((listing, index) => ({
+      loc: absolute(`/listings/${slugOf(listing, index)}/`),
+      lastmod: (listing.data_last_updated ?? fetchedAt).slice(0, 10),
+      changefreq: 'weekly',
+      priority: '0.6',
+    })),
   ].sort((a, b) => a.loc.localeCompare(b.loc));
 
   const urls = entries
