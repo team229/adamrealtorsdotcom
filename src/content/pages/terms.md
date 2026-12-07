@@ -1,5 +1,5 @@
 ---
-title: "Terms of Use | Adam the Realtor"
+title: "Terms of Use | Adam Shaaban | Century 21 Realtor"
 description: "Terms of use for adamtherealtor.com, including acceptable use, intellectual property, disclaimers and limitation of liability."
 h1: "Terms of Use"
 eyebrow: "Legal"

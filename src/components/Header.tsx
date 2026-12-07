@@ -74,14 +74,14 @@ export default function Header({ pathname }: HeaderProps) {
           {/* Brand lockup — always links home. */}
           <a
             href="/"
-            aria-label="Adam the Realtor — homepage"
+            aria-label="Adam Shaaban | Century 21 Realtor — homepage"
             className="flex shrink-0 items-center"
           >
             <span
               className="inline text-[17px] font-bold text-foreground sm:text-lg"
               style={{ fontFamily: 'var(--font-heading)' }}
             >
-              Adam the Realtor
+              Adam Shaaban | Century 21 Realtor
             </span>
           </a>
 

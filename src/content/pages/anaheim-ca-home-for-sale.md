@@ -1,6 +1,6 @@
 ---
-title: "Anaheim Houses for Sale | Adam the Realtor"
-description: "Explore houses for sale in Anaheim, CA, with Adam the Realtor at Century 21. Get help buying, selling, or investing in Anaheim real estate."
+title: "Anaheim Houses for Sale | Adam Shaaban | Century 21 Realtor"
+description: "Explore houses for sale in Anaheim, CA, with Adam Shaaban | Century 21 Realtor at Century 21. Get help buying, selling, or investing in Anaheim real estate."
 h1: "Houses for Sale in Anaheim, CA"
 eyebrow: "Anaheim, CA"
 kind: city
@@ -205,7 +205,7 @@ Every property is different, so the selling strategy should be based on the home
 <a class="cta-inline" href="/home-valuation/" target="_blank" rel="noopener noreferrer">Request a Home Value Estimate <span aria-hidden="true">→</span></a>
 <a class="cta-inline" href="/sellers/">Discuss Selling Your Anaheim Home <span aria-hidden="true">→</span></a>
 
-## Why Work With Adam the Realtor?
+## Why Work With Adam Shaaban | Century 21 Realtor?
 
 Buying or selling real estate involves important financial decisions. My role is to help you understand the process, evaluate your options, and make informed decisions throughout the transaction.
 

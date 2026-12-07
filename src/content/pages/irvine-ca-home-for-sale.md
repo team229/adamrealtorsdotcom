@@ -1,7 +1,7 @@
 ---
-title: "Irvine CA Homes for Sale | Adam the Realtor"
-description: "Explore houses for sale in Irvine, CA, with Adam the Realtor at Century 21. Get guidance buying, selling, renting, or investing in Irvine real estate."
-h1: "Irvine Houses for Sale \u2013 Find Your Next Home with Adam the Realtor"
+title: "Irvine CA Homes for Sale | Adam Shaaban | Century 21 Realtor"
+description: "Explore houses for sale in Irvine, CA, with Adam Shaaban | Century 21 Realtor at Century 21. Get guidance buying, selling, renting, or investing in Irvine real estate."
+h1: "Irvine Houses for Sale \u2013 Find Your Next Home with Adam Shaaban | Century 21 Realtor"
 eyebrow: "Irvine, CA"
 kind: city
 route: /irvine-ca-home-for-sale/
@@ -9,7 +9,7 @@ lede: "Planned villages, parks, and access to major employment centers \u2014 co
 updated: 2026-10-31
 city: "Irvine"
 faqs:
-  - q: "How can Adam the Realtor help me buy a home in Irvine?"
+  - q: "How can Adam Shaaban | Century 21 Realtor help me buy a home in Irvine?"
     a: "I can help you define your property search, review available listings, arrange showings, compare relevant sales, prepare and negotiate offers, and navigate the transaction through closing."
   - q: "Can you help me sell my home in Irvine, CA?"
     a: "Yes. I can help you review comparable properties, develop a pricing strategy, prepare your home for listing, coordinate marketing, evaluate offers, and manage the transaction through closing."
@@ -28,7 +28,7 @@ faqs:
   - q: "What should I know about HOA fees and Mello-Roos taxes when buying in Irvine?"
     a: "Some Irvine properties have HOA fees, and some may be subject to Mello-Roos or other special assessments. These costs vary by property and community. Review the applicable documents and tax information for the specific home before making a purchase decision."
   - q: "How can I find newly listed homes for sale in Irvine, CA?"
-    a: "You can monitor current MLS or real estate portal listings and filter by location, price, bedrooms, property type, and other requirements. Contact Adam the Realtor for help reviewing current listings that match your criteria."
+    a: "You can monitor current MLS or real estate portal listings and filter by location, price, bedrooms, property type, and other requirements. Contact Adam Shaaban | Century 21 Realtor for help reviewing current listings that match your criteria."
 ---
 
 Looking for Irvine houses for sale? Whether you're buying your first home, moving to a larger property, downsizing, or exploring real estate as an investment, finding the right home starts with understanding Irvine's neighborhoods, property options, and ownership costs.
@@ -39,7 +39,7 @@ I'm Adam, a real estate agent with Century 21 serving Southern California. With 
 
 If you're searching for homes for sale in Irvine, CA, I can help you compare available listings, understand the buying process, evaluate offers, and make informed decisions at every stage. If you're selling, I'll help you develop a pricing and marketing strategy based on your property's features and the current market.
 
-Ready to explore Irvine real estate? Contact or text Adam the Realtor to discuss your goals.
+Ready to explore Irvine real estate? Contact or text Adam Shaaban | Century 21 Realtor to discuss your goals.
 
 ## Explore Homes for Sale in Irvine, CA
 
@@ -135,7 +135,7 @@ Before scheduling showings, think about:
 - The property's condition, maintenance requirements, and potential renovation costs.
 - I'll help you compare available homes and neighborhoods based on your priorities, so you can make a decision with a clearer understanding of the trade-offs.
 
-## Work with Adam the Realtor to Buy a Home in Irvine
+## Work with Adam Shaaban | Century 21 Realtor to Buy a Home in Irvine
 
 Searching online is a useful first step, but buying a home involves more than finding a listing you like. You need to compare properties, understand the offer terms, assess the condition of the home, and keep track of financing and transaction deadlines.
 
@@ -163,7 +163,7 @@ When you're ready to proceed, I'll help you review the proposed price and contra
 
 After acceptance, the transaction may involve inspections, appraisal, title review, disclosures, lender requirements, and additional documentation. I'll help you keep track of the process and coordinate with the relevant professionals as the transaction moves toward closing.
 
-Searching for an Irvine buyer's agent? Contact Adam the Realtor to discuss your budget, preferred neighborhoods, and next steps.
+Searching for an Irvine buyer's agent? Contact Adam Shaaban | Century 21 Realtor to discuss your budget, preferred neighborhoods, and next steps.
 
 ## Selling a Home in Irvine? Build a Strategy Before Listing
 
@@ -222,7 +222,7 @@ Before purchasing a property as an investment, consider:
 
 Don't evaluate an investment solely on its purchase price or projected rent. Actual returns depend on expenses, market conditions, financing, and how the property performs over time.
 
-## Why Work with Adam the Realtor?
+## Why Work with Adam Shaaban | Century 21 Realtor?
 
 Buying or selling a home is a major financial decision, and the process can become complicated when pricing, negotiations, financing, and deadlines all come into play.
 

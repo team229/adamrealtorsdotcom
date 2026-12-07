@@ -1,7 +1,7 @@
 ---
-title: "Sell Your House in Orange County, CA | Adam the Realtor"
-description: "Ready to sell your house in Orange County, CA? Adam the Realtor helps homeowners price, market, and negotiate their home sale with confidence. Call today."
-h1: "Sell Your House in Orange County, CA with Adam the Realtor"
+title: "Sell Your House in Orange County, CA | Adam Shaaban | Century 21 Realtor"
+description: "Ready to sell your house in Orange County, CA? Adam Shaaban | Century 21 Realtor helps homeowners price, market, and negotiate their home sale with confidence. Call today."
+h1: "Sell Your House in Orange County, CA with Adam Shaaban | Century 21 Realtor"
 eyebrow: "Seller's Guide"
 kind: service
 route: /sellers/
@@ -30,7 +30,7 @@ faqs:
     a: "Your estimated proceeds depend on the sale price minus the mortgage payoff, selling expenses, agreed credits, taxes, and other applicable charges. A seller net sheet can help estimate the amount you may receive, but the final figure depends on the actual transaction."
 ---
 
-## Sell Your House in Orange County, CA with Adam the Realtor
+## Sell Your House in Orange County, CA with Adam Shaaban | Century 21 Realtor
 
 Selling a home is a major financial decision. You want to price it correctly, attract serious buyers, negotiate favorable terms, and understand how much you may receive after closing. Whether you're planning to sell your home in Anaheim, move to another Orange County city, or prepare an investment property for sale, having a clear strategy can make the process easier to manage.
 
@@ -40,9 +40,9 @@ My role goes beyond putting a property on the market. I help sellers understand 
 
 If you're researching how to sell a house in Orange County, let's start with your goals, your timeline, and what the current market may mean for your property.
 
-Ready to sell? Call or text Adam the Realtor to discuss your property and request a home value estimate.
+Ready to sell? Call or text Adam Shaaban | Century 21 Realtor to discuss your property and request a home value estimate.
 
-## Why Work with Adam the Realtor to Sell Your Home?
+## Why Work with Adam Shaaban | Century 21 Realtor to Sell Your Home?
 
 Choosing the right listing agent means finding someone who understands the selling process, communicates clearly, and can help you evaluate your options throughout the transaction.
 
@@ -95,7 +95,7 @@ Online valuation tools can provide a starting point, but they may not account fo
 
 If you're planning to sell your home in Anaheim or elsewhere in Orange County, contact Adam to discuss your property, selling timeline, and pricing questions.
 
-Call or text Adam the Realtor to start your home valuation discussion.
+Call or text Adam Shaaban | Century 21 Realtor to start your home valuation discussion.
 
 ## How to Sell a House in Orange County, CA
 

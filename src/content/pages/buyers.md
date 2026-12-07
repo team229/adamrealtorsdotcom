@@ -1,5 +1,5 @@
 ---
-title: "Buy a House in Orange County, CA | Adam the Realtor"
+title: "Buy a House in Orange County, CA | Adam Shaaban | Century 21 Realtor"
 description: "Buying a house in Orange County? Search homes for sale, get pre-approved, and get guidance from offer to closing with Adam, a Century 21 agent."
 h1: "Buy a House in Orange County, California with Adam"
 eyebrow: "Buyer's Guide"

@@ -1,6 +1,6 @@
 ---
-title: "Adam the Realtor | Orange County Homes for Sale"
-description: "Find homes for sale in Orange County, CA, with Adam the Realtor at Century 21. Expert help buying, selling, renting, and investing across Southern California."
+title: "Orange County Homes for Sale | Adam Shaaban | Century 21 Realtor"
+description: "Find homes for sale in Orange County, CA, with Adam Shaaban | Century 21 Realtor at Century 21. Expert help buying, selling, renting, and investing across Southern California."
 h1: "Find Your Next Home in Orange County, CA"
 eyebrow: "Century 21 Affiliated \u00b7 Orange County, CA"
 kind: home
@@ -26,7 +26,7 @@ faqs:
     a: "Compare the property's location, price, condition, distance from the coast, insurance requirements, and ongoing maintenance costs. Coastal properties can have different ownership considerations, so review the details of each home before making an offer."
   - q: "Can I find condos and townhomes in Orange County?"
     a: "Yes. Orange County has condos and townhomes in a variety of communities, including Anaheim, Irvine, Fullerton, Huntington Beach, and other areas. Compare purchase prices, HOA fees, community rules, amenities, and maintenance responsibilities."
-  - q: "Does Adam the Realtor help buyers and sellers outside Orange County?"
+  - q: "Does Adam Shaaban | Century 21 Realtor help buyers and sellers outside Orange County?"
     a: "Adam serves clients throughout Southern California, with a focus on helping people buy, sell, rent, and explore residential real estate opportunities. Contact him to discuss your preferred location and confirm whether he can assist with your specific transaction."
 ---
 

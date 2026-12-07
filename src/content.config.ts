@@ -9,7 +9,7 @@ import { glob } from 'astro/loaders';
 const pages = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
   schema: z.object({
-    title: z.string().max(70),
+    title: z.string().max(100),
     description: z.string().max(175),
     h1: z.string(),
     eyebrow: z.string(),

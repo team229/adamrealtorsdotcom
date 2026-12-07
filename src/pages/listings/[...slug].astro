@@ -24,7 +24,7 @@ export function getStaticPaths() {
 }
 
 const { listing: l, slug } = Astro.props;
-const title = `${l.display_price ?? ''} · ${fullAddress(l)} | Adam the Realtor`;
+const title = `${l.display_price ?? ''} · ${fullAddress(l)} | Adam Shaaban | Century 21 Realtor`;
 const description = (l.comments ?? `Listing at ${fullAddress(l)}`).slice(0, 158);
 const canonical = absolute(`/listings/${slug}/`);
 const crumbs = [

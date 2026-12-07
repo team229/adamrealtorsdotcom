@@ -1,6 +1,6 @@
 ---
-title: "Accessibility Statement | Adam the Realtor"
-description: "Adam the Realtor is committed to a website that is usable and welcoming for everyone. Read our accessibility commitment and how to request help."
+title: "Accessibility Statement | Adam Shaaban | Century 21 Realtor"
+description: "Adam Shaaban | Century 21 Realtor is committed to a website that is usable and welcoming for everyone. Read our accessibility commitment and how to request help."
 h1: "Accessibility Statement"
 eyebrow: "Legal"
 kind: legal
@@ -9,7 +9,7 @@ lede: "Our commitment to keeping this website usable for every visitor — and h
 updated: 2026-10-27
 ---
 
-Adam the Realtor is committed to providing a website that is usable and welcoming for everyone.
+Adam Shaaban | Century 21 Realtor is committed to providing a website that is usable and welcoming for everyone.
 
 ## Our commitment
 

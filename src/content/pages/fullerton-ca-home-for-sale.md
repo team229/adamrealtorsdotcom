@@ -1,7 +1,7 @@
 ---
-title: "Fullerton Houses for Sale | Adam the Realtor"
-description: "Explore homes for sale in Fullerton, CA, with Adam the Realtor at Century 21. Get help buying, selling, and comparing Fullerton real estate."
-h1: "Houses for Sale in Fullerton, CA \u2013 Find Your Next Home with Adam the Realtor"
+title: "Fullerton Houses for Sale | Adam Shaaban | Century 21 Realtor"
+description: "Explore homes for sale in Fullerton, CA, with Adam Shaaban | Century 21 Realtor at Century 21. Get help buying, selling, and comparing Fullerton real estate."
+h1: "Houses for Sale in Fullerton, CA \u2013 Find Your Next Home with Adam Shaaban | Century 21 Realtor"
 eyebrow: "Fullerton, CA"
 kind: city
 route: /fullerton-ca-home-for-sale/
@@ -9,7 +9,7 @@ lede: "Historic neighborhoods, established single-family homes, and a walkable d
 updated: 2026-10-26
 city: "Fullerton"
 faqs:
-  - q: "How can Adam the Realtor help me buy a home in Fullerton, CA?"
+  - q: "How can Adam Shaaban | Century 21 Realtor help me buy a home in Fullerton, CA?"
     a: "I can help you define your property requirements, explore available listings, compare homes, prepare an offer, navigate negotiations, and coordinate the steps leading to closing. The process starts with understanding your budget and what you want from your next home."
   - q: "Can Adam help me sell my house in Fullerton?"
     a: "Yes. Seller services can include reviewing comparable properties, developing a pricing and marketing strategy, preparing the home for listing, evaluating offers, and guiding you through escrow and closing."
@@ -42,7 +42,7 @@ Explore Fullerton houses for sale, compare available properties, and let's discu
 Looking to buy in Fullerton? Let's narrow down your options based on your budget, preferred location, and property requirements.
 
 <a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Explore Fullerton Homes for Sale <span aria-hidden="true">→</span></a>
-<a class="cta-inline" href="/contact/">Contact Adam the Realtor <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/contact/">Contact Adam Shaaban | Century 21 Realtor <span aria-hidden="true">→</span></a>
 
 ## Explore Homes for Sale in Fullerton, California
 
@@ -140,7 +140,7 @@ Before deciding on a neighborhood, make a list of your priorities. These might i
 
 School assignments, local conditions, and property restrictions can vary by address. Verify relevant information independently before making a decision.
 
-## Work with Adam the Realtor, a Fullerton Real Estate Agent
+## Work with Adam Shaaban | Century 21 Realtor, a Fullerton Real Estate Agent
 
 Buying a home can become stressful when you're trying to compare listings, understand disclosures, coordinate inspections, and negotiate an offer at the same time. Having a real estate agent guide the process can help you make more informed decisions and keep track of important steps.
 

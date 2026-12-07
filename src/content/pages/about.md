@@ -8,7 +8,7 @@ route: /about/
 lede: "A Century 21 agent with more than a decade of sales experience, helping buyers, sellers, renters, and investors across Southern California."
 updated: 2026-10-26
 faqs:
-  - q: "What services does Adam the Realtor provide?"
+  - q: "What services does Adam Shaaban | Century 21 Realtor provide?"
     a: "I help clients buy and sell residential properties, explore rental opportunities, and evaluate real estate investments across Southern California. Services can include property searches, listing preparation, pricing guidance, offer negotiations, and support through escrow and closing."
   - q: "Can Adam help first-time home buyers?"
     a: "Yes. I can help first-time buyers understand the home buying process, explore suitable properties, prepare offers, and navigate the steps after an offer is accepted. I'll also help you identify questions to discuss with your lender and other professionals involved in the transaction."
@@ -18,7 +18,7 @@ faqs:
     a: "The selling strategy may include pricing analysis, recommendations for preparing the property, professional photography, listing preparation, MLS exposure, showings, and offer negotiation. The approach is tailored to the property, seller's objectives, and current competition."
   - q: "Can Adam help me find an investment or rental property?"
     a: "Yes. I can help you identify properties to evaluate and consider factors such as purchase price, location, rental demand, expenses, and resale potential. Investment returns are not guaranteed, so financing, taxes, maintenance, and risk should also be considered."
-  - q: "Does Adam the Realtor serve Orange County?"
+  - q: "Does Adam Shaaban | Century 21 Realtor serve Orange County?"
     a: "Yes. I help buyers and sellers explore residential real estate opportunities across Orange County, including Anaheim, Fullerton, Garden Grove, Orange, Huntington Beach, Irvine, Newport Beach, and Westminster."
   - q: "Can I work with Adam to buy a home in Anaheim?"
     a: "Yes. I can help you search Anaheim homes for sale, compare available properties, arrange viewings, and evaluate offers based on your needs and budget."
@@ -74,7 +74,7 @@ Real estate can serve different purposes depending on your financial goals and c
 
 I can help you identify properties worth exploring, understand local market conditions, and consider factors such as purchase price, rental demand, ongoing expenses, and resale potential. Investment decisions should also account for financing, taxes, maintenance, and risk, so it's important to evaluate the complete picture rather than relying on projected returns alone.
 
-## Why Work With Adam the Realtor?
+## Why Work With Adam Shaaban | Century 21 Realtor?
 
 ### More Than 10 Years of Sales Experience
 

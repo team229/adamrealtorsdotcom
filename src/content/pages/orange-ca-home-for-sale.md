@@ -1,7 +1,7 @@
 ---
-title: "Orange CA Homes for Sale | Adam the Realtor"
-description: "Explore houses for sale in Orange, CA, with Adam the Realtor at Century 21. Get help buying, selling, and comparing Orange real estate."
-h1: "Houses for Sale in Orange, CA \u2013 Find Your Next Home with Adam the Realtor"
+title: "Orange CA Homes for Sale | Adam Shaaban | Century 21 Realtor"
+description: "Explore houses for sale in Orange, CA, with Adam Shaaban | Century 21 Realtor at Century 21. Get help buying, selling, and comparing Orange real estate."
+h1: "Houses for Sale in Orange, CA \u2013 Find Your Next Home with Adam Shaaban | Century 21 Realtor"
 eyebrow: "Orange, CA"
 kind: city
 route: /orange-ca-home-for-sale/
@@ -9,7 +9,7 @@ lede: "A historic downtown, tree-lined streets, and distinct neighborhoods make 
 updated: 2026-10-26
 city: "Orange"
 faqs:
-  - q: "How can Adam the Realtor help me buy a home in Orange, CA?"
+  - q: "How can Adam Shaaban | Century 21 Realtor help me buy a home in Orange, CA?"
     a: "I can help you define your requirements, explore available listings, compare properties, prepare an offer, navigate negotiations, and understand the steps leading to closing. We begin by discussing your budget, preferred location, and what you need in a home."
   - q: "Can Adam help me sell my house in Orange?"
     a: "Yes. Seller services can include reviewing comparable properties, developing a pricing and marketing strategy, preparing your home for listing, evaluating offers, and guiding you through escrow and closing."
@@ -40,7 +40,7 @@ Whether you're buying your first home, moving to a different neighborhood, looki
 Explore Orange houses for sale, compare available properties, and let's discuss what you're looking for in your next home.
 
 <a class="cta-inline" href="/listings/" target="_blank" rel="noopener noreferrer">Explore Orange Homes for Sale <span aria-hidden="true">→</span></a>
-<a class="cta-inline" href="/contact/">Contact Adam the Realtor <span aria-hidden="true">→</span></a>
+<a class="cta-inline" href="/contact/">Contact Adam Shaaban | Century 21 Realtor <span aria-hidden="true">→</span></a>
 
 ## Explore Homes for Sale in Orange, California
 
@@ -155,7 +155,7 @@ Before narrowing your search, make a list of your priorities:
 
 Property conditions, school assignments, HOA requirements, and historic restrictions can vary by address. Verify the details that matter to you before making an offer.
 
-## Work with Adam the Realtor, an Orange Real Estate Agent
+## Work with Adam Shaaban | Century 21 Realtor, an Orange Real Estate Agent
 
 Buying a home can become complicated when you're balancing property searches, financing, disclosures, inspections, and negotiations. Having an agent guide you through the process can help you understand your options and keep track of important decisions.
 

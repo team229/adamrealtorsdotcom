@@ -1,5 +1,5 @@
 ---
-title: "Privacy Notice | Adam the Realtor"
+title: "Privacy Notice | Adam Shaaban | Century 21 Realtor"
 description: "How Adam Shaaban, REALTOR at Century 21 Affiliated, collects, uses, shares and protects personal information on adamtherealtor.com."
 h1: "Privacy Notice"
 eyebrow: "Legal"

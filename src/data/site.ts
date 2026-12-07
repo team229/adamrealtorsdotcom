@@ -43,7 +43,7 @@ export interface ContactMethod {
 export const SITE_URL = import.meta.env.PUBLIC_SITE_URL || 'https://www.adamtherealtor.com';
 
 export const site = {
-  name: 'Adam the Realtor',
+  name: 'Adam Shaaban | Century 21 Realtor',
   url: SITE_URL,
   agentName: 'Adam',
   agentFullName: 'Adam Shaaban',
