@@ -47,15 +47,20 @@ export default function ContactForm() {
     );
   };
 
-  const buildPayload = () => ({
-    first_name: values.firstName,
-    last_name: values.lastName,
-    phone: values.phone,
-    email: values.email,
-    message: values.message,
-    inquiry_types: selectedTopics,
-    source: 'adamtherealtor.com/contact',
-  });
+  const buildPayload = () => {
+    const topicLine = selectedTopics.length
+      ? `\n\nInterested in: ${selectedTopics.join(', ')}`
+      : '';
+    return {
+      name: `${values.firstName} ${values.lastName}`.trim(),
+      email: values.email,
+      phone: values.phone,
+      message: `${values.message}${topicLine}`,
+      inquiry_types: selectedTopics,
+      source: 'adamtherealtor.com/contact',
+      consent: true,
+    };
+  };
 
   const fallbackMailto = () => {
     const subject = encodeURIComponent(
@@ -80,28 +85,39 @@ export default function ContactForm() {
     setError('');
 
     if (!ENDPOINT) {
-      // No backend wired up yet — hand the lead to the visitor's mail client
-      // rather than silently dropping the message.
-      fallbackMailto();
-      setStatus('sent');
+      // No endpoint configured at build time. Never claim success: the lead
+      // was not delivered, so offer the mail client as a backstop.
+      setError(
+        'We could not send your message right now. Please email Adam directly and your inquiry will still reach him.',
+      );
+      setStatus('error');
       return;
     }
+
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 10000);
 
     try {
       const res = await fetch(ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(buildPayload()),
+        signal: controller.signal,
       });
       if (!res.ok) throw new Error(`Request failed with ${res.status}`);
       setStatus('sent');
     } catch (err) {
       setError(
-        err instanceof Error
-          ? err.message
-          : 'Something went wrong. Please try again.',
+        err instanceof DOMException && err.name === 'AbortError'
+          ? 'The message took too long to send. Please email Adam directly so nothing is lost.'
+          : err instanceof Error
+            ? 'We could not send your message. Please email Adam directly so nothing is lost.'
+            : 'Something went wrong. Please email Adam directly so nothing is lost.',
       );
+      if (import.meta.env.DEV) console.error('Contact form submit failed:', err);
       setStatus('error');
+    } finally {
+      window.clearTimeout(timeout);
     }
   };
 
@@ -346,7 +362,20 @@ export default function ContactForm() {
             </label>
 
             {status === 'error' && (
-              <p className="text-sm text-destructive">{error}</p>
+              <div
+                role="alert"
+                className="border border-destructive/50 bg-destructive/10 p-3 text-sm text-white"
+              >
+                <p>{error}</p>
+                <button
+                  type="button"
+                  onClick={fallbackMailto}
+                  className="mt-2 inline-flex items-center gap-1.5 font-semibold text-white underline underline-offset-4"
+                >
+                  <Mail size={14} />
+                  Email {site.email}
+                </button>
+              </div>
             )}
 
             <button
