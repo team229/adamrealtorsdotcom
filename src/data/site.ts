@@ -98,6 +98,25 @@ export const cityPages: CityPage[] = [
   },
 ];
 
+/**
+ * Full Orange County service area for the listings city filter. The dropdown
+ * only filters the CRMLS inventory; these extra cities are not city pages.
+ */
+export const serviceAreaCities: string[] = [
+  ...cityPages.map((city) => city.name),
+  'Santa Ana',
+  'Costa Mesa',
+  'Tustin',
+  'Buena Park',
+  'La Habra',
+  'Placentia',
+  'Yorba Linda',
+  'Fountain Valley',
+  'Seal Beach',
+  'Cypress',
+  'Villa Park',
+];
+
 export const neighborhoodNewsUrl =
   'https://engage.century21.com/neighborhood_news/page?agent_uuid=a22c6308-ef0b-4be8-8764-be65c7effe93&status=active&days=30&from_email=false&ptype=1%2C2%2C3%2C4%2C5%2C7%2C9';
 

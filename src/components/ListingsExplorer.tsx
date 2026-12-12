@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { serviceAreaCities, site } from '@/data/site';
 
 export interface CardListing {
   slug: string;
@@ -21,10 +22,11 @@ export default function ListingsExplorer({ items }: { items: CardListing[] }) {
   const [beds, setBeds] = useState('0');
   const [sort, setSort] = useState('default');
 
-  const cities = useMemo(
-    () => Array.from(new Set(items.map((i) => i.city).filter(Boolean))).sort(),
-    [items],
-  );
+  const cityOptions = useMemo(() => {
+    const withListings = Array.from(new Set(items.map((i) => i.city).filter(Boolean))).sort();
+    const rest = serviceAreaCities.filter((c) => !withListings.includes(c)).sort();
+    return [...withListings, ...rest];
+  }, [items]);
   const types = useMemo(
     () => Array.from(new Set(items.map((i) => i.type).filter(Boolean))).sort(),
     [items],
@@ -43,6 +45,8 @@ export default function ListingsExplorer({ items }: { items: CardListing[] }) {
     return out;
   }, [items, city, type, beds, sort]);
 
+  const cityHasListings = city === 'all' || items.some((i) => i.city === city);
+
   return (
     <div>
       <div className="mb-8 grid grid-cols-1 gap-3 border border-border bg-card p-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -50,7 +54,7 @@ export default function ListingsExplorer({ items }: { items: CardListing[] }) {
           City
           <select value={city} onChange={(e) => setCity(e.target.value)} className="border border-border bg-background px-3 py-2 text-sm font-normal text-foreground">
             <option value="all">All cities</option>
-            {cities.map((c) => <option key={c} value={c}>{c}</option>)}
+            {cityOptions.map((c) => <option key={c} value={c}>{c}</option>)}
           </select>
         </label>
         <label className="flex flex-col gap-1 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
@@ -116,9 +120,20 @@ export default function ListingsExplorer({ items }: { items: CardListing[] }) {
       </div>
 
       {visible.length === 0 && (
-        <p className="border border-border bg-card p-8 text-center text-muted-foreground">
-          No listings match these filters. Try widening your search.
-        </p>
+        city !== 'all' && !cityHasListings ? (
+          <div className="border border-border bg-card p-8 text-center">
+            <p className="font-semibold text-foreground">No active listings in {city} right now</p>
+            <p className="mt-2 text-sm text-muted-foreground">
+              Call or text Adam at{' '}
+              <a href={site.phoneHref} className="font-semibold text-primary hover:underline">{site.phone}</a>{' '}
+              to ask about upcoming homes in {city}.
+            </p>
+          </div>
+        ) : (
+          <p className="border border-border bg-card p-8 text-center text-muted-foreground">
+            No listings match these filters. Try widening your search.
+          </p>
+        )
       )}
     </div>
   );
