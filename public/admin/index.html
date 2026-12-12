@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Site Manager — Adam Shaaban</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="login-view" class="login-page">
+    <div class="login-card">
+      <div class="login-brand">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <p class="login-sub">Adam Shaaban — Site Manager</p>
+      </div>
+
+      <h1>Log In</h1>
+
+      <div id="login-error" class="login-error" role="alert" hidden>
+        The username or password you entered is incorrect.
+      </div>
+
+      <form id="login-form" novalidate>
+        <label for="username">Username or Email Address</label>
+        <input id="username" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" autofocus />
+
+        <label for="password">Password</label>
+        <div class="password-wrap">
+          <input id="password" name="password" type="password" autocomplete="current-password" />
+          <button type="button" id="toggle-password" class="toggle-password" aria-label="Show password" aria-pressed="false">Show</button>
+        </div>
+
+        <button type="submit" class="button-primary">Log In</button>
+      </form>
+
+      <p class="login-note">
+        This is a static preview for the site owner. It is not connected to a live account system and does not authenticate anyone.
+      </p>
+    </div>
+  </main>
+
+  <div id="console-view" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
