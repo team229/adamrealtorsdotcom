@@ -1,0 +1,35 @@
+---
+import { ArrowUpRight } from 'lucide-react';
+---
+
+<section aria-labelledby="webinar-cta-heading" class="border-b border-[#111]/10 bg-[#d8c3a5] text-[#111]">
+  <div
+    class="mx-auto flex max-w-[1200px] flex-col items-start gap-6 px-6 py-10 sm:flex-row sm:items-center sm:justify-between sm:gap-10 sm:py-12"
+  >
+    <div class="flex items-start gap-4">
+      <span class="mt-1.5 hidden h-10 w-px shrink-0 bg-[#111]/25 sm:block" aria-hidden="true"></span>
+      <h2
+        id="webinar-cta-heading"
+        class="max-w-3xl text-[26px] leading-[1.18] sm:text-[32px] lg:text-[36px]"
+        style="font-family: var(--font-heading)"
+      >
+        Learn the tips to navigating the current real estate market and securing your dream home
+      </h2>
+    </div>
+
+    <a
+      href="https://webinar.adamtherealtor.com"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Register Now for the real estate webinar (opens in a new tab)"
+      class="group inline-flex w-full shrink-0 items-center justify-center gap-2 bg-[#111] px-7 py-4 text-[13px] font-semibold tracking-[0.08em] text-[#FAF9F6] transition-colors hover:bg-[#2a2a2a] sm:w-auto"
+    >
+      Register Now
+      <ArrowUpRight
+        size={16}
+        aria-hidden="true"
+        class="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+      />
+    </a>
+  </div>
+</section>

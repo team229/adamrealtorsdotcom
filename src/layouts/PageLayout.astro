@@ -3,6 +3,7 @@ import { render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import HomeHero from '@/components/HomeHero.astro';
+import WebinarCta from '@/components/WebinarCta.astro';
 import HomeQuickLinks from '@/components/HomeQuickLinks.astro';
 import HomeStatsBand from '@/components/HomeStatsBand.astro';
 import ContentAside from '@/components/ContentAside.astro';
@@ -177,6 +178,7 @@ const schemas = [
   {kind === 'home' ? (
     <>
       <HomeHero />
+      <WebinarCta />
       <HomeQuickLinks />
       <HomeStatsBand />
     </>
