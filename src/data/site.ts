@@ -222,14 +222,12 @@ export const contact = {
   },
   socialProof: {
     responseTime: '< 2 hrs',
-    satisfactionRate: '98%',
-    clientsHelped: '500+',
+    satisfactionRate: '100%',
     yearsInSoCal: '12+',
   },
   stats: [
     { value: '< 2 hrs', label: 'Avg. response time' },
-    { value: '98%', label: 'Client satisfaction' },
-    { value: '500+', label: 'Clients helped' },
+    { value: '100%', label: 'Client satisfaction' },
     { value: '12+', label: 'Years in SoCal' },
   ],
   contactMethods: [
