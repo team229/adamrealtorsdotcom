@@ -48,7 +48,7 @@ set +a
 for item in "${DUE[@]}"; do
   pubdate="${item%%|*}"; slug="${item#*|}"
   SRC="scheduled/${pubdate}-${slug}.md"
-  DEST="src/content/blog/${slug}.md"
+  DEST="src/content/pages/blog/${slug}.md"
 
   if [ -f "$DEST" ]; then
     log "already published: $slug"
