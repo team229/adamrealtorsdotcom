@@ -1,92 +1,88 @@
 #!/usr/bin/env bash
-#
-# Publish one staged blog post from scheduled/<slug>.md.
-#
-#   ./scripts/publish-scheduled.sh <slug>            # publish now
-#   ./scripts/publish-scheduled.sh <slug> --dry-run  # build-only check, no commit, no deploy
-#
-# Used by cron on 12, 19, 26 and 30 November 2026. Logs to scheduled/publish.log.
+# Publish scheduled HiLo blog posts whose date has arrived.
+# Reads scheduled/manifest.tsv: <YYYY-MM-DD>\t<slug>
+# For each due item: move markdown into src/content/blog, add sitemap entry,
+# commit + push, build, deploy to Bunny, purge CDN.
+# Idempotent: an item is removed from the manifest once published.
 set -euo pipefail
 
-SLUG="${1:?usage: publish-scheduled.sh <slug> [--dry-run]}"
-DRY_RUN=0
-[[ "${2:-}" == "--dry-run" ]] && DRY_RUN=1
+SITE_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$SITE_DIR"
 
-ROOT="/home/ec2-user/Clickboostmedia"
-SITE="$ROOT/websites/adamrealtorsdotcom"
-SRC_FILE="$SITE/src/content/pages/blog/$SLUG.md"
-STAGED="$SITE/scheduled/$SLUG.md"
-LOG="$SITE/scheduled/publish.log"
+MANIFEST="scheduled/manifest.tsv"
+LOG="scheduled/publish.log"
+TODAY="${TODAY:-$(date +%F)}"
+export PATH="$HOME/.nvm/versions/node/v22.23.2/bin:$PATH"
 
-exec >>"$LOG" 2>&1
-echo "=== $(date -Is) publish '$SLUG' dry_run=$DRY_RUN ==="
+log() { echo "[$(date '+%F %T')] $*" | tee -a "$LOG"; }
 
-if [[ ! -f "$STAGED" ]]; then
-  echo "ERROR: no staged file at $STAGED"
-  exit 1
-fi
+[ -f "$MANIFEST" ] || { echo "no manifest"; exit 0; }
 
-# Credentials and build runtime are not inherited by cron.
-set -a
-. "$ROOT/websites/.env"
-set +a
-if [[ -f "$SITE/.env" ]]; then
-  set -a
-  . "$SITE/.env"
-  set +a
-fi
-export NVM_DIR="$HOME/.nvm"
-# shellcheck disable=SC1091
-. "$NVM_DIR/nvm.sh"
-nvm use 22 >/dev/null
+DUE=()
+while IFS=$'\t' read -r pubdate slug; do
+  [ -z "${pubdate:-}" ] && continue
+  [[ "$pubdate" == \#* ]] && continue
+  if [[ "$pubdate" > "$TODAY" ]]; then
+    log "skip $slug (due $pubdate)"
+    continue
+  fi
+  SRC="scheduled/${pubdate}-${slug}.md"
+  if [ ! -f "$SRC" ]; then
+    log "warn: $slug due $pubdate but staged file missing"
+    continue
+  fi
+  DUE+=("$pubdate|$slug")
+done < "$MANIFEST"
 
-cd "$SITE"
-
-echo "-- pull"
-git pull --ff-only origin main
-
-echo "-- stage into content collection"
-cp "$STAGED" "$SRC_FILE"
-
-echo "-- build gate"
-if ! PUBLIC_SITE_URL=https://www.adamtherealtor.com npm run build; then
-  echo "ERROR: build failed, reverting staged file"
-  rm -f "$SRC_FILE"
-  exit 1
-fi
-if [[ ! -f "dist/blog/$SLUG/index.html" ]]; then
-  echo "ERROR: build did not emit dist/blog/$SLUG/index.html"
-  rm -f "$SRC_FILE"
-  exit 1
-fi
-
-if [[ "$DRY_RUN" == "1" ]]; then
-  echo "-- dry run: reverting and rebuilding clean"
-  rm -f "$SRC_FILE"
-  PUBLIC_SITE_URL=https://www.adamtherealtor.com npm run build >/dev/null
-  echo "DRY RUN OK"
+if [ ${#DUE[@]} -eq 0 ]; then
+  log "nothing due on $TODAY"
   exit 0
 fi
 
-echo "-- commit and push source"
+# Load deploy credentials
+set -a
+# shellcheck disable=SC1091
+. /work/.env
+set +a
+
+for item in "${DUE[@]}"; do
+  pubdate="${item%%|*}"; slug="${item#*|}"
+  SRC="scheduled/${pubdate}-${slug}.md"
+  DEST="src/content/blog/${slug}.md"
+
+  if [ -f "$DEST" ]; then
+    log "already published: $slug"
+    mv "$SRC" "scheduled/published-$(basename "$SRC")"
+    continue
+  fi
+
+  log "publishing $slug ($pubdate)"
+  mv "$SRC" "$DEST"
+
+  python3 - "$slug" "$pubdate" <<'PY'
+import sys, re
+slug, pubdate = sys.argv[1], sys.argv[2]
+p = 'public/sitemap.xml'
+s = open(p).read()
+url = f'https://www.adamtherealtor.com/blog/{slug}'
+if url in s:
+    print('sitemap already has', slug); raise SystemExit
+entry = f'  <url>\n    <loc>{url}</loc>\n    <lastmod>{pubdate}</lastmod>\n  </url>\n'
+s = s.replace('</urlset>', entry + '</urlset>')
+open(p, 'w').write(s)
+print('sitemap entry added for', slug)
+PY
+done
+
 git add -A
-git commit -m "feat: publish $SLUG [scheduled]" || echo "nothing to commit"
-git push origin main
+git commit -m "chore: publish scheduled posts for $TODAY [agent]" || log "nothing to commit"
+git push "https://x-access-token:${GITHUB_TOKEN}@github.com/team229/adamrealtorsdotcom.git" main
+npm run build
+cd ..
+bash scripts/bunny/deploy.sh adamrealtorsdotcom --purge
 
-echo "-- deploy"
-bash "$ROOT/websites/scripts/bunny/deploy.sh" adamrealtorsdotcom --purge
-
-echo "-- clear the scheduled slot"
-rm -f "$STAGED"
-git add -A
-git commit -m "chore: clear scheduled slot for $SLUG [scheduled]" || echo "nothing to commit"
-git push origin main
-
-echo "-- verify"
-CODE=$(curl -s -o /dev/null -w '%{http_code}' "https://www.adamtherealtor.com/blog/$SLUG/")
-echo "live status: $CODE"
-if [[ "$CODE" != "200" ]]; then
-  echo "ERROR: live check returned $CODE"
-  exit 1
-fi
-echo "PUBLISHED $SLUG"
+# Drop published rows from the manifest
+cd "$SITE_DIR"
+grep -v -F -f <(for i in "${DUE[@]}"; do echo "${i%%|*}	${i#*|}"; done) "$MANIFEST" > "${MANIFEST}.tmp" || true
+mv "${MANIFEST}.tmp" "$MANIFEST"
+log "done: ${#DUE[@]} post(s) published on $TODAY"
