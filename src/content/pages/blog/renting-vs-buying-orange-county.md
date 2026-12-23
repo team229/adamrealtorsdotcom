@@ -31,7 +31,7 @@ faqs:
     a: "Enough for the down payment, closing costs of roughly 2% to 5% of the price, moving and setup, and a reserve the lender wants to see after closing. Draining every account to close is the mistake I see most often. The affordability guide walks through the cash side, and assistance programs can cover part of the down payment."
 ---
 
-Almost every rent versus buy conversation I have starts the same way. Someone puts two numbers on a napkin, the rent on one side and a mortgage payment on the other, and decides from there.
+Almost every rent versus buy conversation I have starts the same way. Someone puts two numbers on a napkin, the rent on one side and a mortgage payment on the other, and decides from there. If you want the short decision framework first, start with [Buying vs Renting in Orange County: How to Decide](/blog/buying-vs-renting-orange-county/).
 
 Those numbers are not comparable. One is the total price of housing. The other is a partial price of owning, with several of the largest costs left off the napkin.
 

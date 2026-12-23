@@ -27,7 +27,7 @@ faqs:
 
 Quick answer: Buying in Orange County usually makes more sense if you plan to stay several years, have savings for a down payment and closing costs, have stable income and want to build equity. Renting makes more sense if you may move soon, want flexibility, are still building savings or credit, or want to test a neighbourhood first. Compare the full monthly cost of owning, not just the mortgage, against your rent.
 
-“Should I keep renting or buy?” is one of the most common questions I hear. There’s no one right answer; it depends on your finances, plans and lifestyle. This guide gives you a practical way to compare.
+“Should I keep renting or buy?” is one of the most common questions I hear. There’s no one right answer; it depends on your finances, plans and lifestyle. This guide gives you a practical way to compare. If you want the full ten-year math with a worked example, see [Renting or Buying in Orange County? How to Run the Numbers](/blog/renting-vs-buying-orange-county/).
 
 ## The real monthly cost of owning
 
